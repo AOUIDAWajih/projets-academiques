@@ -1,91 +1,50 @@
-# 🎓 Projets Académiques            
+# 🎓 Projets académiques et personnels
 
-Bienvenue sur mon dépôt **projets-academiques**, qui regroupe l'ensemble de mes travaux réalisés en **science des données**, **intelligence artificielle**, et **développement informatique**.  
-Chaque dossier contient un ou plusieurs notebooks/documentations liés à des projets concrets, souvent réalisés lors de cours, de compétitions Kaggle ou de recherches personnelles.
+Data Science, Machine Learning, NLP, LLM et IA appliquée. Les projets principaux ont chacun **leur dépôt dédié** (code, README, instructions pour les lancer). Ce dépôt sert de **vue d'ensemble** et regroupe aussi les petits projets de prédiction.
 
----
+## 🚀 Projets principaux
 
-## 🗂️ Table des matières
- 
-- [📁 Computer Vision](#-computer-vision)
-- [📁 Kaggle Competition](#-kaggle-competition)
-- [📁 LLMs (Large Language Models)](#-llms-large-language-models)
-- [📁 NLP (Natural Language Processing)](#-nlp-natural-language-processing)
-- [📁 Prediction Projects](#-prediction-projects)
-- [📁 Time Series](#-time-series)
-- [📁 Projets universitaires](#-projets-universitaires)
-- [📁 n8n workflows (IA Agents)](#-n8n-workflows-ia-agents)
+| Projet | Sujet | Résultat | Stack |
+|---|---|---|---|
+| [🥇 kaggle-medical-summarization](https://github.com/AOUIDAWajih/kaggle-medical-summarization) | Résumé automatique d'articles médicaux par LLM | **1ère place** de la compétition Kaggle (ROUGE) | Python, LLM |
+| [🤖 agentic-ai-rag](https://github.com/AOUIDAWajih/agentic-ai-rag) | Système multi-agents avec RAG (ETL, analyse, prévision, recommandation) | Application Streamlit | Streamlit, ChromaDB, Gemini |
+| [😊 emotion-detection-cnn](https://github.com/AOUIDAWajih/emotion-detection-cnn) | CNN from scratch, 7 émotions faciales (FER-2013) | ≈ 63 % de précision de validation, démo Streamlit | TensorFlow/Keras, OpenCV |
+| [💬 bert-sentiment-yelp](https://github.com/AOUIDAWajih/bert-sentiment-yelp) | Fine-tuning de BERT, avis Yelp sur 5 classes | ≈ 0,56 de précision sur 5 classes | Transformers, PyTorch |
+| [🚀 mistral-qlora-finetuning](https://github.com/AOUIDAWajih/mistral-qlora-finetuning) | Fine-tuning de Mistral-7B avec QLoRA et PEFT | Notebook GPU | PEFT, TRL, bitsandbytes |
+| [🔋 time-series-demand-forecasting](https://github.com/AOUIDAWajih/time-series-demand-forecasting) | Prévision de la demande énergétique horaire | RMSE 3 916 MW | XGBoost |
+| [🔢 mnist-classification](https://github.com/AOUIDAWajih/mnist-classification) | Chiffres manuscrits : réseaux de neurones, SVM, k-NN | ≈ 96 % de précision de validation | scikit-learn, TensorFlow |
 
----
+## 📁 Contenu de ce dépôt
 
-## 📁 Computer Vision
+| Dossier | Description |
+|---|---|
+| [`Computer_Vision/`](./Computer_Vision) | MNIST et détection d'émotions |
+| [`NLP/`](./NLP) | Fine-tuning de BERT |
+| [`LLMs/`](./LLMs) | Fine-tuning de Mistral-7B (QLoRA) |
+| [`RAG projects/`](./RAG%20projects) | Système multi-agents avec RAG |
+| [`Time-Series/`](./Time-Series) | Prévision avec XGBoost |
+| [`Kaggle_Competition/`](./Kaggle_Competition) | Résumé d'articles scientifiques (1ère place) |
+| [`Prediction projects/`](./Prediction%20projects) | Cancer du sein, délais e-commerce, qualité du vin, salaires, troubles du sommeil, Titanic (notebooks et jeux de données) |
+| [`n8n_workflows/`](./n8n_workflows) | Automatisations avec agents IA |
+| [`uni_projects/`](./uni_projects) | Projets universitaires |
 
-> Notebooks liés à la vision par ordinateur : classification d'images, détection, augmentation de données, CNNs, etc.
+## 🛠️ Compétences mobilisées
 
-🔗 [Accéder au dossier](./Computer_Vision)
+Python · pandas · scikit-learn · TensorFlow/Keras · PyTorch · Hugging Face · XGBoost · RAG · fine-tuning de LLM · Streamlit · OpenCV · n8n
 
----
+## ▶️ Lancer un projet
 
-## 📁 Kaggle Competition
+Chaque dépôt dédié contient ses commandes d'installation et de lancement. Pour un notebook de ce dépôt :
 
-> Projets réalisés pour des compétitions Kaggle : exploration de données, modélisation et évaluation.
+```bash
+git clone https://github.com/AOUIDAWajih/projets-academiques.git
+cd projets-academiques
+pip install jupyter pandas numpy scikit-learn matplotlib
+jupyter notebook
+```
 
-🔗 [Accéder au dossier](./Kaggle_Competition)
+## 👤 Auteur
 
----
+**Wajih Aouida**, Data Scientist et ingénieur IA, Paris. [LinkedIn](https://www.linkedin.com/in/wajihaouida-data) · [Portfolio](https://aouidawajih.github.io/)
 
-## 📁 LLMs (Large Language Models)
-
-> Fine-tuning, inférence, et évaluation de modèles de langage à grande échelle (BERT, GPT, etc.).
-
-🔗 [Accéder au dossier](./LLMs)
-
----
-
-## 📁 NLP (Natural Language Processing)
-
-> Projets en traitement du langage naturel : classification de texte, résumé automatique, analyse de sentiments, etc.
-
-🔗 [Accéder au dossier](./NLP)
-
----
-
-## 📁 Prediction Projects
-
-> Projets de prédiction supervisée (régression, classification) sur divers jeux de données.
-
-🔗 [Accéder au dossier](./Prediction%20projects)
-
----
-
-## 📁 Time Series
-
-> Analyses de séries temporelles : prévision, détection d’anomalies, ARIMA, LSTM, Prophet, etc.
-
-🔗 [Accéder au dossier](./Time-Series)
-
----
-
-## 📁 Projets universitaires
-
-> Projets réalisés dans le cadre de mes cours à l’université.
-
-🔗 [Accéder au dossier](./uni_projects)
-
----
-
-## 📁 n8n_workflows (IA Agents)
-
-> n8n Workflows : Automatisation et IA pour la transcription de vidéos, résumé d’emails et génération d’images.
-
-🔗 [Accéder au dossier](./n8n_workflows)
-
----
-
-## 🛠️ Installation & Reproduction
-
-1. Cloner le dépôt :
-
-   ```bash
-   git clone https://github.com/AOUIDAWajih/projets-academiques.git
-   cd projets-academiques
+Licence Apache 2.0.
